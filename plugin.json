@@ -1,0 +1,17 @@
+{
+  "name": "agy-docker-ops",
+  "displayName": "AGY Docker Ops",
+  "description": "Production-grade Dockerfiles, multi-stage image hardening, and Docker Compose troubleshooting for Antigravity.",
+  "version": "1.0.0",
+  "author": {
+    "name": "heavyless",
+    "url": "https://github.com/heavyless"
+  },
+  "repository": "https://github.com/heavyless/agy-docker-ops-plugin",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Convert this Dockerfile into a minimal, non-root multi-stage build",
+    "Debug why our Docker Compose services cannot reach each other",
+    "Optimize Docker layer caching and write a clean .dockerignore"
+  ]
+}
